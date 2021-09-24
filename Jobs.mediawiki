@@ -11,14 +11,16 @@ Just like in life, you'll find yourself not getting very far unless you have a j
 * [[Plumber]]
 * [[Lumberjack]]
 * [[Hobo]]
+* [[Fisherman]]
+* [[???]]
 
 == Special Jobs ==
-* [https://mogl.fandom.com/wiki/Mayor Mayor]
+* [[Mayor]]
 
 == Unoffical Jobs ==
-* [https://mogl.fandom.com/wiki/Darkzone_Farmer Darkzone Farmer]
+* Darkzone Farmer
 * Hotel Manager
-* [https://mogl.fandom.com/wiki/Vigilante Vigilante]
+* Vigilante
 * Real Estate
 * Potion Brewer
 * Used Car Salesman
