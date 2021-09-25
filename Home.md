@@ -1,3 +1,9 @@
+## About Us
+
+The most advanced game of life in Minecraft, MOGL incorporates elements of GTA and The Sims but offers much, much more. Create a business empire, become a crime lord, or run for Mayor. Build your own home, roleplay with friends, and uncover the secrets of our world!
+
+Experience it for yourself at **play.mogl.today** (Java 1.17.1).
+
 ## Popular Pages
 * [[Jobs]]
 * [[MOGL Beta]]
