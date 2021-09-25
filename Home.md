@@ -1,7 +1,8 @@
 ## Popular Pages
 * [[Jobs]]
-* [[The Phillipa Engine]]
 * [[MOGL Beta]]
+* [[Major Update]]
+* [[The Phillipa Engine]]
 
 ## Guides
 * How to Play MOGL
