@@ -9,9 +9,9 @@
 * How to be a Mayor
 
 ## Lore
-* Lore #1
-* Lore #2
+* [[Springfield]]
+* [[Walter "Nuggets" Nelson]]
+* [[The Letter Cube Killer]]
 
 ## Trivia
-* MOGL History?
 * [[MOGL Beta]]
