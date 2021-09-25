@@ -9,6 +9,12 @@
 * How to be a Mayor
 
 ## Lore
+### People
+* [[Walter "Nuggets" Nelson]]
+* [[Walter "Nuggies" Nuggets IV]]
+* [[The Letter Cube Killer]]
+* [[Scarlett Skreeva (The Rat Queen)]]
+### Places
 * [[Noroware]]
 * [[Shelbyville]]
 * [[Pigleton]]
@@ -17,8 +23,7 @@
 * [[Springfield]]
 * [[Oakwood]]
 * [[Applecrest]]
-* [[Walter "Nuggets" Nelson]]
-* [[The Letter Cube Killer]]
+### Things
 * [[Quantum T.H.I.N.G.]]
 
 ## Trivia
