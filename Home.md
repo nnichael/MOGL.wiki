@@ -9,10 +9,12 @@
 * How to be a Mayor
 
 ## Lore
+* [[Noroware]]
 * [[Springfield]]
 * [[Oakwood]]
 * [[Walter "Nuggets" Nelson]]
 * [[The Letter Cube Killer]]
+* [[Quantum T.H.I.N.G.]]
 
 ## Trivia
 * [[MOGL Beta]]
