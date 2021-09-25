@@ -10,8 +10,13 @@
 
 ## Lore
 * [[Noroware]]
+* [[Shelbyville]]
+* [[Pigleton]]
+* [[Twin Peaks]]
+* [[Ardisia]]
 * [[Springfield]]
 * [[Oakwood]]
+* [[Applecrest]]
 * [[Walter "Nuggets" Nelson]]
 * [[The Letter Cube Killer]]
 * [[Quantum T.H.I.N.G.]]
