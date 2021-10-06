@@ -1,0 +1,13 @@
+== About ==
+A Unique Access Key is a randomly generated, 20 digit, numerical code. It is used to gain access to the MOGL server while in its Pre-Release phase.
+
+== How to get Unique Access Key ==
+The most common way to get a key is through content creators who are sponsored by MOGL. 
+
+=== Content Creators ===
+
+* Coming Soon
+* Coming Soon
+* Coming Soon
+
+Another way is through our official [https://discord.com/invite/bkwnvts discord]. Here you can enter raffles and try to win keys at random.
