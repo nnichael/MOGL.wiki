@@ -5,6 +5,7 @@ The most advanced game of life in Minecraft, MOGL incorporates elements of GTA a
 Experience it for yourself at **play.mogl.today** (Java 1.17.1).
 
 ## Popular Pages
+* [[Pre-Release FAQ]]
 * [[Jobs]]
 * [[MOGL Beta]]
 * [[Major Update]]
