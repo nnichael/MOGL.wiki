@@ -20,7 +20,7 @@ Once you log into the new world, you will be asked to create your character agai
 Yes. Along with the new world, you'll have MANY new features and changes to try out!
 
 ## When is the Pre-Release opening?
-We are shooting for October. We have no exact date yet, and this estimation may change in the future. Sometime in October is the only information we have to give right now. This wiki will be updated when have have more info.
+October 16th, 3:00 PM PST
 
 ## How can I join the Pre-Release
 The Pre-Release is exclusive to staff, VIP++ players, and those with a [[Unique Access Key]]. Check out the [[Unique Access Key]] to learn more!
