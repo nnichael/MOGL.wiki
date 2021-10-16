@@ -7,7 +7,7 @@ Your teeth will fall out. You will stink. You will die. Do not ever, in any way,
 
 Now, let's cook!
 
-### Step 1 - Ingredients
+## Step 1 - Ingredients
 Making meth in MOGL requires a few ingredients:
 - x1 Iodine (dropped by Miner)
 - x1 Phosphorus (dropped by Cop)
@@ -17,26 +17,26 @@ Making meth in MOGL requires a few ingredients:
 
 Many of these ingredients require you to be at least prestige level 1.
 
-### Step 2 - Tools
+## Step 2 - Tools
 To combine these ingredients, you'll need a **Butcher Block**, and a **Beaker**.
 Chemistry supplies can all be purchased at the Adult Learning Center located in [[Oakwood]] (check your GPS).
 While you're there, also purchase an **Erlenmeyer Flask**, and a **Pipette**.
 A Butcher Block can be purchased all over. The Seaside Mall may be a good place to start.
 While you're there, also purchase a **Baking Sheet**, and, if you don't already have one, a **Stove**.
 
-### Step 3 - Mixing
+## Step 3 - Mixing
 Combine all the ingredients from Step 1 using the **Beaker** on a **Butcher Block**. Cook these ingredients for 40 seconds. Careful! Some of the cooking in this process may cause explosions if not looked after.
 After you finish the cook, you will receive **Methamphetamine Mixture**.
 
-### Step 3 - Heating things up...
+## Step 3 - Heating things up...
 Cook your **Methamphetamine Mixture** using an **Erlenmeyer Flask** on a **Stove** for 40 seconds. EXPLOSION WARNING. Keep an eye on your timing!
 Finish the cook, and you will receive **Heated Methamphetamine Mixture**
 
-### Step 4 - Extract
+## Step 4 - Extract
 Using a Pipette on a Butcher block, cook the **Heated Methamphetamine Mixture**. 40 seconds. This will produce **Methamphetamine Extract**.
 
-### Step 5 - Crystallize
+## Step 5 - Crystallize
 Finally, using a Stove and a Baking Sheet, cook the **Methamphetamine Extract** for 40 seconds. This will produce Methamphetamine. Sell this to a Meth Dealer to earn money!
 
-### In-Game Disclaimer
+## In-Game Disclaimer
 Making meth in MOGL is illegal, and will give you Wanted Levels!
