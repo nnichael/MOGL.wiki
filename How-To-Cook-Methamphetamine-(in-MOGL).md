@@ -28,14 +28,14 @@ While you're there, also purchase a **Baking Sheet**, and, if you don't already 
 Combine all the ingredients from Step 1 using the **Beaker** on a **Butcher Block**. Cook these ingredients for 40 seconds. Careful! Some of the cooking in this process may cause explosions if not looked after.
 After you finish the cook, you will receive **Methamphetamine Mixture**.
 
-## Step 3 - Heating things up...
+## Step 4 - Heating things up...
 Cook your **Methamphetamine Mixture** using an **Erlenmeyer Flask** on a **Stove** for 40 seconds. EXPLOSION WARNING. Keep an eye on your timing!
 Finish the cook, and you will receive **Heated Methamphetamine Mixture**
 
-## Step 4 - Extract
+## Step 5 - Extract
 Using a Pipette on a Butcher block, cook the **Heated Methamphetamine Mixture**. 40 seconds. This will produce **Methamphetamine Extract**.
 
-## Step 5 - Crystallize
+## Step 6 - Crystallize
 Finally, using a Stove and a Baking Sheet, cook the **Methamphetamine Extract** for 40 seconds. This will produce Methamphetamine. Sell this to a Meth Dealer to earn money!
 
 ## In-Game Disclaimer
