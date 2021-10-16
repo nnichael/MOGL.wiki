@@ -6,6 +6,7 @@ Experience it for yourself at **play.mogl.today** (Java 1.17.1).
 
 ## Popular Pages
 * [[Pre-Release FAQ]]
+* [[How To Cook Methamphetamine (in MOGL)]]
 * [[Jobs]]
 * [[MOGL Beta]]
 * [[Major Update]]
