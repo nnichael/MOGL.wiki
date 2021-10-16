@@ -13,9 +13,9 @@ Experience it for yourself at **play.mogl.today** (Java 1.17.1).
 * [[The Phillipa Engine]]
 
 ## Guides
-* How to Play MOGL
-* How to Cook
-* How to be a Mayor
+* [[How To Cook Methamphetamine (in MOGL)]]
+* TBD
+* TBD
 
 ## Lore
 ### People
