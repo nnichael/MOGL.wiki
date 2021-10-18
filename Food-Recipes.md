@@ -1,5 +1,5 @@
 ## Mush
-To create Mush, cook anything incorrectly.
+Cook anything incorrectly to make mush.
 
 ## Pan-Fried Salmon
 * x1 Raw Salmon 
