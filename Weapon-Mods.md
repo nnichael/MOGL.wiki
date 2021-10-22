@@ -1,3 +1,8 @@
+## Where to find weapon mods:
+- Trash Barrels
+- Pigleton Packages Online Store
+- Traveling Salesman
+
 ## ⚙ Crusher ⚙
 - +1 Damage
 - +10% Crit Chance
