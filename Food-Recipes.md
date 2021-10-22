@@ -122,3 +122,58 @@ Cook anything incorrectly to make mush.
 * x1 Milk
 * (Optional) x1 Banana (or Blueberry, or Apple) 
 * _Cooked on a Butcher Block with a Mixing Bowl._
+
+## Muffins (Plain, Blueberry, Banana, Banana Walnut, Apple)
+* x1 Flour
+* x1 Milk
+* x1 Egg
+* (Optional) x1 Banana (or Apple, or Blueberry)
+or
+* (Optional) x1 Banana & x1 Walnut
+* _Cooked on a Stove with a Muffin Pan._
+
+## Tomato Sauce
+* x1 Tomato
+* _Cooked on a Stove with a Pan._
+
+## Meat Sauce
+* x1 Tomato Sauce
+* x1 Raw Ground Beef
+* x1 Onion
+* _Cooked on a Stove with a Pan._
+
+## Bechamel Sauce
+* x1 Milk
+* x1 Flour
+* _Cooked on a Stove with a Pot OR Pan._
+
+## Spinach Pesto Sauce
+* x1 Spinach
+* x1 Parmesan Cheese
+* _Cooked on a Stove with a Pot OR Pan._
+
+## Sausage
+* x1 Raw Sausage
+* _Cooked on a Stove with a Pan._
+
+## Meatballs & Potatoes
+* x1 Raw Ground Beef
+* x1 Raw Potato
+* _Cooked on a Stove with a Pan._
+
+## Fish & Chips
+* x1 Raw Eastern Cod
+* x1 Raw Potato
+* _Cooked on a Stove with a Pan._
+
+## Caesar Salad
+* x1 Romaine Lettuce
+* x1 Parmesan Cheese
+* _Cooked on a Stove with a Pan._
+
+## Cornbread
+* x1 Corn
+* x1 Flour
+* x1 Milk
+* x1 Egg
+* _Cooked on a Stove with a Pan OR Baking Sheet OR Muffin Pan._
