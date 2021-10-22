@@ -14,8 +14,11 @@ Experience it for yourself at **play.mogl.today** (Java 1.17.1).
 
 ## Guides
 * [[How To Cook Methamphetamine (in MOGL)]]
-* [[Food Recipes]]
 * TBD
+
+## Lists
+* [[Food Recipes]]
+* [[Weapon Mods]]
 
 ## Lore
 ### People
