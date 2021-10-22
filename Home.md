@@ -34,6 +34,7 @@ Experience it for yourself at **play.mogl.today** (Java 1.17.1).
 * [[Ardisia]]
 * [[Springfield]]
 * [[Oakwood]]
+* [[Seaside]]
 * [[Applecrest]]
 ### Things
 * [[Quantum T.H.I.N.G.]]
