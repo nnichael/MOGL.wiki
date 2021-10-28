@@ -130,3 +130,21 @@
 - +10% Unbreaking Chance
 - +0.2 Knockback
 - +3% Life Steal Chance
+
+## 🕋 Renegade 🕋
+- +3 Damage
+- -300% Critical Chance
+- -300% Unbreaking Chance
+
+## 🛢 Bouncer 🛢
+- -2 Damage
+- -0.1 Attack Speed
+- -20% Critical Chance
+- -50% Unbreaking Chance
+- +1 Knockback
+- -10% Life Steal Chance
+
+## 🍼 Hard Boiled 🍼
+- +0.5 Damage
+- +50% Unbreaking Chance
+- +0.5 Knockback
