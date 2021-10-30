@@ -182,3 +182,49 @@ or
 * x1 Any Bread
 * x1 Strawberry Jam (or Blueberry Jam, or Honey, or Sunny Side Up Egg)
 * _Cooked on a Butcher Block with a Cutting Board_
+
+## Cooked Pasta (All Kinds)
+* x1 Any Raw Pasta
+* x1 Any Liquid
+* _Cooked on a Stove with a Pot._
+
+## Greek Salad
+* x1 Romaine Lettuce
+* x1 Black Olives
+* x1 Cucumber
+* x1 Mozzarella Cheese
+* x1 Onion
+* _Cooked on a Butcher Block in a Mixing Bowl_
+
+## Tortillas (Corn, Flour)
+* x1 Any Liquid
+* x1 Corn (or Flour)
+* _Cooked on a Stove in a Pan_
+
+## Taco (Beef, Chicken)
+* x1 Corn Tortillas
+* x1 Any Cooked Beef (or Any Cooked Chicken)
+* _Cooked on a Butcher Block with a Cutting Board_
+
+## Beef Burrito
+* x1 Flour Tortillas
+* x1 Any Cooked Beef
+* _Cooked on a Butcher Block with a Cutting Board_
+
+## Quesadilla (Plain, Beef, Chicken)
+* x1 Any Tortilla
+* x1 Any Cheese
+* (Optional) x1 Any Raw Beef (or Any Raw Poultry)
+* _Cooked on a Stove in a Pan_
+
+## Mashed Potatoes
+* x2 Baked Potato
+* x1 Any Liquid
+* _Cooked on a Butcher Block in a Mixing Bowl_
+
+## Meat Gumbo
+* x2 Any Raw Beef
+* x1 Onion
+* x1 Tomato
+* x1 Any Liquid
+* _Cooked on a Stove in a Pot_
