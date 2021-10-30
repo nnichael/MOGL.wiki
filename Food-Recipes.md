@@ -169,7 +169,7 @@ or
 ## Caesar Salad
 * x1 Romaine Lettuce
 * x1 Parmesan Cheese
-* _Cooked on a Stove with a Pan._
+* _Cooked on a Butcher Block with a Mixing Bowl._
 
 ## Cornbread
 * x1 Corn
@@ -177,3 +177,8 @@ or
 * x1 Milk
 * x1 Egg
 * _Cooked on a Stove with a Pan OR Baking Sheet OR Muffin Pan._
+
+## Toast (Jams, Honey, Egg)
+* x1 Any Bread
+* x1 Strawberry Jam (or Blueberry Jam, or Honey, or Sunny Side Up Egg)
+* _Cooked on a Butcher Block with a Cutting Board_
