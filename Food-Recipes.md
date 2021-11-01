@@ -1,6 +1,11 @@
 ## Mush
 Cook anything incorrectly to make mush.
 
+## Coffee
+* x1 Coffee Beans (any roast)
+* x1 Any Liquid
+* _Cooked on a Stove with a Percolator_
+
 ## Pan-Fried Salmon
 * x1 Raw Salmon 
 * _Cooked on a Stove with a Pan._
