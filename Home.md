@@ -16,6 +16,13 @@ Experience it for yourself at **play.mogl.today** (Java 1.17.1).
 * [[How To Cook Methamphetamine (in MOGL)]]
 * TBD
 
+## Documentation
+### Jobs
+* [[Lawn Mower]]
+* [[Miner]]
+* [[Lumberjack]]
+* [[Fisherman]]
+
 ## Lists
 * [[Food Recipes]]
 * [[Weapon Mods]]
