@@ -21,7 +21,7 @@ Experience it for yourself at **play.mogl.today** (Java 1.17.1).
 * [[Lawn Mower]]
 * [[Miner]]
 * [[Lumberjack]]
-* [[Fisherman]]
+* [[Cop]]
 
 ## Lists
 * [[Food Recipes]]
