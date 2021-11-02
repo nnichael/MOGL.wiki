@@ -11,7 +11,7 @@
 
 ## Pay
 
- * Base Pay: $0.04
+* Base Pay: $0.04
 * Promotion Bonus Pay: $0.02
 * Max Prestige Pay: $2.00
 * Max Prestige Pay Bonus: $1.00
