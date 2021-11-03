@@ -13,7 +13,7 @@ This job gives a **Control Pole** upon joining.
     * Zoology - 3
     * Numismatology - 1
     * Physical Education - 1
-* This job require a clean record.
+* This job requires a clean record.
 
 ## Pay
 
