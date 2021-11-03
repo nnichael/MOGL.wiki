@@ -61,6 +61,11 @@ Lily of the Valley | 30 | 12
 Wither Rose | 10 | 13
 Rabbit Spawn Egg | 1 | 14
 Bee Spawn Egg | 1 | 15
+
+## Food Drop
+
+Food Drop | Rarity* | Minimum Prestige Level
+--- | --- | ---
 Raw Potato | 10 | 2
 
 *Lower = More rare
