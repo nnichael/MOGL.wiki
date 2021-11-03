@@ -22,6 +22,12 @@ Experience it for yourself at **play.mogl.today** (Java 1.17.1).
 * [[Miner]]
 * [[Lumberjack]]
 * [[Cop]]
+* [[Medic]]
+* [[Mob Control]]
+* [[Plumber]]
+* [[Fisherman]]
+* [[Hobo]]
+* [[Postman]]
 
 ## Lists
 * [[Food Recipes]]
