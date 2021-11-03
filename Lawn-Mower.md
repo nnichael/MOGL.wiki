@@ -62,7 +62,7 @@ Wither Rose | 10 | 13
 Rabbit Spawn Egg | 1 | 14
 Bee Spawn Egg | 1 | 15
 
-## Food Drop
+## Food Drops
 
 Food Drop | Rarity* | Minimum Prestige Level
 --- | --- | ---
