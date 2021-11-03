@@ -2,7 +2,7 @@
 
 **Description:** “Find and jail Wanted Criminals for money. Use HANDCUFFS to arrest sitting criminals. Clean Gang Graffiti to earn money. Tow illegally parked vehicles to impound them. Use the License Scanner to catch unlicensed drivers. Use /radio to communicate with fellow Cops! Use /laws and speak to the Mayor to learn more. Quitting this job will decrease your cop knowledge by 1."
 
-This job gives a **Government Pistol** upon joining.
+This job gives a **Government Pistol**, 8 **Handcuffs**, a **Baton**, and a **Police Vest** upon joining.
 
 **Welcome message:** "Welcome to The Force. Here is your government issued pistol."
 
@@ -15,6 +15,7 @@ This job gives a **Government Pistol** upon joining.
     * Physical Education - 2
 * This job requires a clean record.
 * This job requires 16 Life Points.
+* This job requires empty first inventory and chestplate slots.
 
 ## Pay
 
