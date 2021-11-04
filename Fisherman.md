@@ -68,7 +68,7 @@ Raw Sticky Rice | 8 | 2
 
 ## Freshwater Fish
 
-Fish | Difficulty* | Weight
+Fish | Difficulty* | Weight**
 --- | --- | ---
 Eastern Cod | 40 | 100
 Bass | 40 | 90
@@ -82,7 +82,7 @@ Rare Catfish | 90 | 5
 
 ## Saltwater Fish
 
-Fish | Difficulty* | Weight
+Fish | Difficulty* | Weight**
 --- | --- | ---
 Herring | 40 | 100
 Anchovy | 40 | 80
@@ -101,6 +101,8 @@ Swordfish | 70 | 15
 Colossal Squid | 80 | 10
 
 *Higher = more difficult
+
+**Lower = more rare
 
 ##  Business Drops
 
