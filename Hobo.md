@@ -1,6 +1,6 @@
 # Hobo
 
-**Description:** "WARNING: This job is not for the faint of heart. It will challenge your resourcefulness and test your knowledge of MOGL.Beg for money. Place signs around town. Level up by existing. Use §l/fart §eto drop Booty Pellets. Throw booty pellets to drop special items for Medics, Mob Control, and Farmers! Prestige to get better Booty Pellet drops. Lose your job if you have over $2000. Losing your job sets your Promotion back to 0. Throwing Booty Pellets will charge the city. Hearts are limited to 5."
+**Description:** "WARNING: This job is not for the faint of heart. It will challenge your resourcefulness and test your knowledge of MOGL. Beg for money. Place signs around town. Level up by existing. Use /fart to drop Booty Pellets. Throw booty pellets to drop special items for Medics, Mob Control, and Farmers! Prestige to get better Booty Pellet drops. Lose your job if you have over $2000. Losing your job sets your Promotion back to 0. Throwing Booty Pellets will charge the city. Hearts are limited to 5."
 
 ## Requirements
 
