@@ -36,33 +36,8 @@ Level | Required Exp
 
 ## Job Drops
 
-Job Drop | Rarity* | Minimum Prestige Level
---- | --- | ---
-String | 80 | 0
-Bone** | 40 | 1
-Feather | 40 | 2
-Scute | 20 | 3
-Lead | 5 | 4
-Rabbit Foot | 5 | 5
-Leather | 4 | 6
-Skeleton Skull | 4 | 7
-Blaze Powder | 3 | 8
-Slime Ball | 3 | 9
-Turtle Egg | 2 | 10
-
-## Food Drops
-
-Food Drop | Rarity* | Minimum Prestige Level
---- | --- | ---
-Raw Steak | 10 | 3
-Raw Chicken | 10 | 4
-Raw Ground Beef | 10 | 5
-Raw Filet Mignon | 4 | 6
-
-*Lower = More rare
-
-**This item is a business drop
+None
 
 ##  Business Drops
 
-* Bone - See above
+None
