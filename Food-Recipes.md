@@ -25,6 +25,7 @@ Cook anything incorrectly to make mush.
 * x1 Nori
 * x1 Avocado
 * x1 Cream Cheese
+* x1 Sticky Rice
 * _Cooked on a Butcher Block with a Cutting Board._
 
 ## Stovetop Bacon
