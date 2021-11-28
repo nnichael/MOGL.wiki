@@ -19,10 +19,10 @@
 Type of Grass | Pay Multiplier
 --- | ---
 Grass | x1
-Nether Sprouts | x1.5
-Warped Roots | x2
-Warped Fungus | x2.5
-Crimson Fungus | x3
+Nether Sprouts | x2
+Warped Roots | x3
+Warped Fungus | x4
+Crimson Fungus | x5
 Dead Horn Coral | x10
 
 ## Leveling
@@ -46,7 +46,7 @@ Level | Required Exp
 
 Job Drop | Rarity* | Minimum Prestige Level
 --- | --- | ---
-Wheat Seeds (x5) | 150 | 1
+Wheat Seeds | 150 | 1
 Dandelion | 30 | 2
 Poppy | 30 | 3
 Blue Orchid | 30 | 4
