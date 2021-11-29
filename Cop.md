@@ -1,6 +1,6 @@
 # Cop
 
-**Description:** “Find and jail Wanted Criminals for money. Use HANDCUFFS to arrest sitting criminals. Clean Gang Graffiti to earn money. Tow illegally parked vehicles to impound them. Use the License Scanner to catch unlicensed drivers. Use /radio to communicate with fellow Cops! Use /laws and speak to the Mayor to learn more. Quitting this job will decrease your cop knowledge by 1."
+**Description:** “Find and jail Wanted Criminals. Use HANDCUFFS to arrest criminals. Clean Gang Graffiti to earn money. Tow vehicles to impound them. Use a License Scanner to catch unlicensed drivers. Use /radio to communicate with fellow Cops! Use /laws and speak to the Mayor to learn more."
 
 This job gives a **Government Pistol**, 8 **Handcuffs**, a **Baton**, and a **Police Vest** upon joining.
 
@@ -16,8 +16,25 @@ This job gives a **Government Pistol**, 8 **Handcuffs**, a **Baton**, and a **Po
 * This job requires a clean record.
 * This job requires 16 Life Points.
 * This job requires empty first inventory and chestplate slots.
+* This job is not compatible with Medic or Plumber.
+
+## Tools and Features
+
+* Cops can use special tools and weapons:
+    * Government-Issued Pistol
+    * Government-Issued AR
+    * Phone Triangulator - checks for wanted players carrying a phone
+    * License Scanner - checks if a player has a driver's license
+    * Electric Winch - tow improperly parked vehicles
+    * Metal detectors - determine if a player has weapons or tools on them
+* Cops have a few special commands:
+    * /radio (message) - communicate with fellow cops and the Mayor
+    * /track (player) (phoneID) - track down wanted criminals using their phone ID
+* Cops can receive reports of wanted players.
 
 ## Pay
+
+This job does not require job funds.
 
 * Base Pay: $10.00
 * Promotion Bonus Pay: $10.00
@@ -25,15 +42,23 @@ This job gives a **Government Pistol**, 8 **Handcuffs**, a **Baton**, and a **Po
 * Arrest Reward: $(Base Pay + Bonus Pay * Promotion Level) * wanted level
 * Subdue Druggie Reward: $100.00
 * Tow Reward: $750.00
-* Graffiti Cleanup Reward: $750.00
+* Clean Graffiti Reward: $750.00
+* Stop Robbery Bonus: $1000 * team size 
 * Max Prestige Pay: $200.00
 * Max Prestige Pay Bonus: $100.00
 
 ## Leveling
 
-* Maximum Promotion Level: 10
+Cops must successfully stop a robbery to level up.
 
-Level | Exp Reward
+* Maximum Promotion Level: 10
+* Clean Graffiti Exp Reward: 50
+* Tow Vehicle Exp Reward: 50
+* Triangulate Phone Exp Reward: 50
+* Capture Druggie Exp Reward: 5
+* Stop Robbery Exp Reward: 100
+
+Level | Arrest Player Exp Reward
 --- | ---
 0 | 70
 1 | 65
@@ -68,3 +93,9 @@ Phosphorous | 15 | 1
 
 * Methamphetamine - 1/50 chance from subduing a Druggie
 * Fake ID - 1/60 chance from subduing a Druggie
+
+## MISC
+
+* Cops confiscate all methamphetamine from a player upon arrest.
+* The city bank earns money taken from criminals when arrested.
+* The city bank earns $5k from a successfully stopped robbery.
