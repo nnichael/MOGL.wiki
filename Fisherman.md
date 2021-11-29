@@ -13,6 +13,8 @@ This job gives a **Fishing Rod** upon joining.
 
 ## Pay
 
+This job does not require job funds.
+
 * Base Pay (for selling it to a Fish Buyer): Fish quality
 * Fish of the Month Reward (for selling it to a Fish Buyer): Fish quality * 2 
 * Promotion Bonus Pay: $1.00
