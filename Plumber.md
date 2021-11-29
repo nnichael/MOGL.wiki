@@ -10,8 +10,11 @@
     * Numismatology - 1
     * Physical Education - 2
 * This job requires a clean record.
+* This job is not compatible with Cop or Medic.
 
 ## Pay
+
+This job requires job funds.
 
 * Base Plunger Reward: $350.00
 * Base Trash Reward: $15.00
