@@ -16,6 +16,8 @@ This job gives a **Starter Axe** (Wooden Axe) upon joining.
 
 ## Pay
 
+This job requires job funds.
+
 * Base Pay: $3.00
 * Promotion Bonus Pay: $0.50
 * Max Prestige Pay: $20.00
