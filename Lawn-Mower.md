@@ -11,6 +11,8 @@
 
 ## Pay
 
+This job does not require job funds.
+
 * Base Pay: $0.04
 * Promotion Bonus Pay: $0.02
 * Max Prestige Pay: $2.00
