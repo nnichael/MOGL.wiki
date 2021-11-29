@@ -15,6 +15,8 @@
 
 ## Pay
 
+This job does not require job funds.
+
 * Base Pay: Package cost
 * Promotion Bonus Pay: $5.00
 * Max Prestige Pay: $500.00
