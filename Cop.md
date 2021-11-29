@@ -94,7 +94,7 @@ Phosphorous | 15 | 1
 * Methamphetamine - 1/50 chance from subduing a Druggie
 * Fake ID - 1/60 chance from subduing a Druggie
 
-## MISC
+## Misc.
 
 * Cops confiscate all methamphetamine from a player upon arrest.
 * The city bank earns money taken from criminals when arrested.
