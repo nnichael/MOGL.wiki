@@ -17,6 +17,8 @@ This job gives a **Control Pole** upon joining.
 
 ## Pay
 
+This job requires job funds.
+
 * Base Pay: $25.00
 * Promotion Bonus Pay: $5.00
 * Shear Sheep Reward: $300.00
