@@ -17,6 +17,8 @@ This job gives a **Basic Pickaxe** (Wooden Pickaxe) upon joining.
 
 ## Pay
 
+This job requires job funds.
+
 * Base Pay: $0.35
 * Promotion Bonus Pay: $0.20
 * Max Prestige Pay: $7.00
