@@ -12,8 +12,11 @@
     * Anthropology - 5
     * Numismatology - 3
 * This job requires a clean record.
+* This job is not compatible with Cop or Plumber.
 
 ## Pay
+
+This job requires job funds.
 
 * Base Revive Reward: $500.00
 * Base Disinfect Reward: $300.00
@@ -24,6 +27,8 @@
 * Promotion Bonus Pay: $15.00
 * Max Prestige Pay: $200.00
 * Max Prestige Pay Bonus: $5.00
+
+Curing Druggies gives a 3/10 chance of spawning 3 **Rats**.
 
 ## Leveling
 
