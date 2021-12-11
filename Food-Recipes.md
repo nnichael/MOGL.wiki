@@ -234,3 +234,9 @@ or
 * x1 Tomato
 * x1 Any Liquid
 * _Cooked on a Stove in a Pot_
+
+## Gravy
+* x1 Any Stock
+* x1 Onion
+* x1 Flour
+* _Cooked on a Stove in a Pot or Pan_
