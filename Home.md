@@ -39,6 +39,7 @@ Experience it for yourself at **play.mogl.today** (Java 1.17.1).
 * [[Walter "Nuggies" Nuggets IV]]
 * [[The Letter Cube Killer]]
 * [[Scarlett Skreeva (The Rat Queen)]]
+* [[Gurgite]]
 ### Places
 * [[Noroware]]
 * [[Shelbyville]]
