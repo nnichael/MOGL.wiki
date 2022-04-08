@@ -2,25 +2,22 @@
 A Major Update is a version release of MOGL that contains significant changes to gameplay, such as new features, bug fixes and/or the removal of features. These updates are usually released two or three months apart from each other.
 
 == List of Major Updates ==
-* The "Business Ethics" Update (November 11, 2019)
+* The "Business Ethics" Update (November 11, 2019) <br /> - ''Businesses and Block/Item Tax''
 
-- ''Businesses and Block/Item Tax''
-* [https://playmogltoday.wixsite.com/news/post/war-night-level-pack-coming-soon The "24/7" Update] (February 4, 2020)
-- ''Removed horses, added Small Blocky Vehicles''
-* [https://playmogltoday.wixsite.com/news/post/the-cop-shock-and-two-special-items-update The "Cop, Shock, and Two Special Items" Update] (February 25, 2020)
-- ''Plungers, Restock Boxes, Tasers''
-* [https://mogl.today/community/index.php?threads/the-feeling-like-ship-update.2/ The "Feeling Like Ship" Update] (March 11, 2020)
-- ''Happiness, Food Quality, Herbs, First Big Nerf For Farmers''
-* [https://mogl.today/community/index.php?threads/the-tchotchke-update.17/ The "Tchotchke" Update] (April 11, 2020)
-- ''Real Estate Rabbits, Sirens, Clappers, ATM 3D Model, Smoker, Physical Phones, Pills''
-* [https://mogl.today/community/index.php?threads/the-gg-ez-e-r-update.35/ The "GG EZ E.R." Update] (May 21, 2020)
-- ''Germs, Syringes, [[Meltdown]], Hats, Phone Games, Toilet 3D Model, Licenses, Gang Territory, Farmer Nerf''
-* [https://mogl.today/community/index.php?threads/the-better-homes-bloodshed-update.43/ The "Better Homes & Bloodshed" Update] (July 28, 2020)
-- ''Temperature returns, Life Points, New Property System, Furniture, Traveling Salesman, Guns, Handcuffs, Shop Robberies, /Fart''
-* [https://mogl.today/community/index.php?threads/the-baby-on-board-update.73/ The "Baby On Board" Update] (September 30, 2020)
-- ''Removed Old Vehicles, [[The Phillipa Engine]], Children, Revamped Leaderboards, Impound Lot, Evidence Locker, Graffiti, Business Exports, New Mob Spawning System, 2021 MOGL Logo''
-* [https://mogl.today/community/index.php?threads/the-of-mice-and-mayors-update.113/ The "Of Mice And Mayors" Update] (December 1, 2020)
-- ''First update made to prepare MOGL for a new world, Two Cities, 1h20m Days, Mayor GUI, Mayor/City Groups/Permissions, Official MOGL Quests, Revamped Shop System, Coupons, Revamped Prison System, Removed Diamond/Netherite Armor, Return of the Hobo Job, Farmer Nerf/Buff''
-*[https://mogl.today/community/index.php?threads/the-me-update.137/ The "Me" Update] (January 30, 2021)
+* [https://playmogltoday.wixsite.com/news/post/war-night-level-pack-coming-soon The "24/7" Update] (February 4, 2020) <br /> - ''Removed horses, added Small Blocky Vehicles''
 
-- Introduced the character creator and an upgraded knowledge system. Implemented the new Ailments/Boosters system with cigarettes and tobacco. Revamped robberies to include Nuggets' Corp. Armed Guards. Added E-mail, sub-properties, kiosks, expiring money, and reset the MOGL world.
+* [https://playmogltoday.wixsite.com/news/post/the-cop-shock-and-two-special-items-update The "Cop, Shock, and Two Special Items" Update] (February 25, 2020) <br /> - ''Plungers, Restock Boxes, Tasers''
+
+* [https://mogl.today/community/index.php?threads/the-feeling-like-ship-update.2/ The "Feeling Like Ship" Update] (March 11, 2020) <br /> - ''Happiness, Food Quality, Herbs, First Big Nerf For Farmers''
+
+* [https://mogl.today/community/index.php?threads/the-tchotchke-update.17/ The "Tchotchke" Update] (April 11, 2020) <br /> - ''Real Estate Rabbits, Sirens, Clappers, ATM 3D Model, Smoker, Physical Phones, Pills''
+
+* [https://mogl.today/community/index.php?threads/the-gg-ez-e-r-update.35/ The "GG EZ E.R." Update] (May 21, 2020) <br /> - ''Germs, Syringes, [[Meltdown]], Hats, Phone Games, Toilet 3D Model, Licenses, Gang Territory, Farmer Nerf''
+
+* [https://mogl.today/community/index.php?threads/the-better-homes-bloodshed-update.43/ The "Better Homes & Bloodshed" Update] (July 28, 2020) <br /> - ''Temperature returns, Life Points, New Property System, Furniture, Traveling Salesman, Guns, Handcuffs, Shop Robberies, /Fart''
+
+* [https://mogl.today/community/index.php?threads/the-baby-on-board-update.73/ The "Baby On Board" Update] (September 30, 2020) <br /> - ''Removed Old Vehicles, [[The Phillipa Engine]], Children, Revamped Leaderboards, Impound Lot, Evidence Locker, Graffiti, Business Exports, New Mob Spawning System, 2021 MOGL Logo''
+
+* [https://mogl.today/community/index.php?threads/the-of-mice-and-mayors-update.113/ The "Of Mice And Mayors" Update] (December 1, 2020) <br /> - ''First update made to prepare MOGL for a new world, Two Cities, 1h20m Days, Mayor GUI, Mayor/City Groups/Permissions, Official MOGL Quests, Revamped Shop System, Coupons, Revamped Prison System, Removed Diamond/Netherite Armor, Return of the Hobo Job, Farmer Nerf/Buff''
+
+*[https://mogl.today/community/index.php?threads/the-me-update.137/ The "Me" Update] (January 30, 2021) <br /> - Introduced the character creator and an upgraded knowledge system. Implemented the new Ailments/Boosters system with cigarettes and tobacco. Revamped robberies to include Nuggets' Corp. Armed Guards. Added E-mail, sub-properties, kiosks, expiring money, and reset the MOGL world.
