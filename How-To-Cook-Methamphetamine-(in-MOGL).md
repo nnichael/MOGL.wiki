@@ -36,7 +36,8 @@ Finish the cook, and you will receive **Heated Methamphetamine Mixture**
 Using a Pipette on a Butcher block, cook the **Heated Methamphetamine Mixture**. 40 seconds. This will produce **Methamphetamine Extract**.
 
 ## Step 6 - Crystallize
-Finally, using a Stove and a Baking Sheet, cook the **Methamphetamine Extract** for 40 seconds. This will produce Methamphetamine. Sell this to a Meth Dealer to earn money!
+Finally, using a Stove and a Baking Sheet, cook the **Methamphetamine Extract** for 40 seconds. This will produce Methamphetamine.
+Happy selling/using (in-game, of course)!
 
 ## In-Game Disclaimer
-Making meth in MOGL is illegal, and will give you Wanted Levels!
+Making meth in MOGL is illegal, and will drop evidence for almost every step of the process!
