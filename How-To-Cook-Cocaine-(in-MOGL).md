@@ -27,7 +27,7 @@ After you finish the cook, you will receive **Cocaine Marinade**.
 To make cocaine, you have to let your Cocaine Marinade sit and rest over the course of 5 in-game days.
 If you move onto the next step before letting your cocaine marinate, it will turn to mush.
 
-## Step 4 - Heating things up...
+## Step 5 - Heating things up...
 Cook your **Cocaine Marinade** using a **Baking Sheet** (or **Pan**) on a **Stove** for 40 seconds.
 Finish the cook, and you will receive the finished product, **Cocaine**. Happy selling/using (in-game, of course)!
 
