@@ -2,15 +2,18 @@
 
 The most advanced game of life in Minecraft, MOGL incorporates elements of GTA and The Sims but offers much, much more. Create a business empire, become a crime lord, or run for Mayor. Build your own home, roleplay with friends, and uncover the secrets of our world!
 
-Experience it for yourself at **play.mogl.today** (Java 1.17.1).
+Experience it for yourself at **play.mogl.today** (Java 1.18.2).
+
+## Getting Started
+
+TBA
 
 ## Popular Pages
-* [[Pre-Release FAQ]]
-* [[How To Cook Methamphetamine (in MOGL)]]
 * [[Jobs]]
-* [[MOGL Beta]]
 * [[Major Update]]
+* [[How To Cook Methamphetamine (in MOGL)]]
 * [[The Phillipa Engine]]
+* [[MOGL Beta]]
 
 ## Guides
 * [[How To Cook Methamphetamine (in MOGL)]]
@@ -56,4 +59,5 @@ Experience it for yourself at **play.mogl.today** (Java 1.17.1).
 
 ## Trivia
 * [[Major Update]]
+* [[Pre-Release FAQ]]
 * [[MOGL Beta]]
