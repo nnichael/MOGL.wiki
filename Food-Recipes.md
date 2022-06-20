@@ -199,6 +199,21 @@ or
 * x1 Any Pasta Sauce (Pesto, Tomato, Meat Sauce, Bechamel)
 * _Cooked on a Butcher Block with a Mixing Bowl._
 
+## Sardine Pasta
+* x1 Cooked Spaghetti
+* x1 Pan-Fried Sardine
+* _Cooked on a Butcher Block with a Mixing Bowl._
+
+## Shrimp Scampi
+* x1 Cooked Spaghetti
+* x1 Pan-Fried Shrimp
+* _Cooked on a Butcher Block with a Mixing Bowl._
+
+## Nigiri
+* x1 Cooked Sticky Rice
+* x1 Pan-Fried Shrimp, OR Raw Swordfish
+* _Cooked on a Butcher Block with a Cutting Board._
+
 ## Greek Salad
 * x1 Romaine Lettuce
 * x1 Black Olives
