@@ -189,10 +189,15 @@ or
 * x1 Strawberry Jam (or Blueberry Jam, or Honey, or Sunny Side Up Egg)
 * _Cooked on a Butcher Block with a Cutting Board_
 
-## Cooked Pasta (All Kinds)
+## Plain Cooked Pasta (All Kinds)
 * x1 Any Raw Pasta
 * x1 Any Liquid
 * _Cooked on a Stove with a Pot._
+
+## Pasta w/ Sauce (any kind)
+* x1 Any Cooked Pasta
+* x1 Any Pasta Sauce (Pesto, Tomato, Meat Sauce, Bechamel)
+* _Cooked on a Butcher Block with a Mixing Bowl._
 
 ## Greek Salad
 * x1 Romaine Lettuce
