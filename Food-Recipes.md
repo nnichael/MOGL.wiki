@@ -248,6 +248,12 @@ or
 * x1 Any Liquid
 * _Cooked on a Butcher Block in a Mixing Bowl_
 
+## Poutine
+* x2 Raw Potato
+* x1 Any Cheese
+* x1 Gravy
+* _Cooked on a Stove in a Pot or Pan_
+
 ## Meat Gumbo
 * x2 Any Raw Beef
 * x1 Onion
