@@ -243,6 +243,10 @@ or
 * (Optional) x1 Any Raw Beef (or Any Raw Poultry)
 * _Cooked on a Stove in a Pan_
 
+## Baked Potato
+* x1 Raw Potato
+* _Cooked in a Stove on a Baking Sheet_
+
 ## Mashed Potatoes
 * x2 Baked Potato
 * x1 Any Liquid
