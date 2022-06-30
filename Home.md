@@ -1,3 +1,7 @@
+### This wiki is under renovation. Thank you for your patience!
+
+![MOGL Logo](https://github.com/nnichael/MOGL/blob/main/MOGL%20Logo.png)
+
 ## About Us
 
 The most advanced game of life in Minecraft, MOGL incorporates elements of GTA and The Sims but offers much, much more. Create a business empire, become a crime lord, or run for Mayor. Build your own home, roleplay with friends, and uncover the secrets of our world!
