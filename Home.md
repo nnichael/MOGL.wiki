@@ -1,5 +1,7 @@
 ### This wiki is under renovation. Thank you for your patience!
 
+_If you have a suggestion for a page, please post it [here](https://mogl.today/community/index.php?threads/wiki-suggestions-thread.570/)._
+
 ![MOGL Logo](https://github.com/nnichael/MOGL/blob/main/MOGL%20Logo.png)
 
 ## About Us
