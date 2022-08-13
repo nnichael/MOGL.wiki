@@ -270,3 +270,9 @@ or
 * x1 Onion
 * x1 Flour
 * _Cooked on a Stove in a Pot or Pan_
+
+## Lasagna
+* x1 Meat Sauce
+* x1 Cooked Lasagna Noodles
+* x1 Mozzarella Cheese
+* _Cooked on a Stove in a Casserole Dish_
